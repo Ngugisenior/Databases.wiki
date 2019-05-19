@@ -12,11 +12,13 @@
 <li>Maintains and preserves data</li>
 </ul>
 <h3>DBMS Functions</h3>
-<ul>Data Storage management</ul>
-<ul>Data transformation and presentation</ul>
-<ul>Security Management</ul>
-<ul>Multiuser access control</ul>
-<ul>Backup and recovery management</ul>
-<ul>Data Integrity Management</ul>
-<ul>Database access languages and application programming interfaces</ul>
-<ul>Databases communication interfaces</ul>
+<ul>
+<li>Data Storage management</li>
+<li>Data transformation and presentation</li>
+<li>Security Management</li>
+<li>Multiuser access control</li>
+<li>Backup and recovery management</li>
+<li>Data Integrity Management</li>
+<li>Database access languages and application programming interfaces</li>
+<li>Databases communication interfaces</li>
+</ul>
