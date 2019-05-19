@@ -11,3 +11,12 @@
 <li>Manages structure and controls access to data</li>
 <li>Maintains and preserves data</li>
 </ul>
+<h3>DBMS Functions</h3>
+<ul>Data Storage management</ul>
+<ul>Data transformation and presentation</ul>
+<ul>Security Management</ul>
+<ul>Multiuser access control</ul>
+<ul>Backup and recovery management</ul>
+<ul>Data Integrity Management</ul>
+<ul>Database access languages and application programming interfaces</ul>
+<ul>Databases communication interfaces</ul>
