@@ -1,5 +1,5 @@
 <h1>Welcome to the Databases wiki!</h1>
-_**Database:<br>**_ a shared, an integrated structure that stores a collection of:
+_**Database:**_<br> a shared, an integrated structure that stores a collection of:
      • End-user data: raw facts of interest to end user
     ** Metadata:** data about data
      • Provides a description of data characteristics and relationships in data
