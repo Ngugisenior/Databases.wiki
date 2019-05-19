@@ -1,4 +1,4 @@
-Welcome to the Databases wiki!\n
+Welcome to the Databases wiki!<br>
 _**Database:**_ a shared, an integrated structure that stores a collection of:
      • End-user data: raw facts of interest to end user
     ** Metadata:** data about data
